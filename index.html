@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salut Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hdr">
+      <div class="logo">S</div>
+      <div class="tit">
+        <h1>Salut Club</h1>
+        <p>loyalty mini-app</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="profile">
+        <img id="avatar" class="avatar" alt="">
+        <div>
+          <div class="muted">Здравствуйте,</div>
+          <div id="name" class="name">Гость</div>
+          <div id="username" class="uname"></div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="num">0</div>
+          <div class="lbl">поинты</div>
+        </div>
+        <div class="stat">
+          <div class="num">0</div>
+          <div class="lbl">визиты</div>
+        </div>
+        <div class="stat">
+          <div class="num">starter</div>
+          <div class="lbl">статус</div>
+        </div>
+      </div>
+    </section>
+
+    <div id="actions-guest" class="actions">
+      <button id="btn-continue" class="btn primary">Продолжить</button>
+      <p id="warn" class="warn">Если кнопка не работает — откройте приложение <b>внутри Telegram</b>.</p>
+    </div>
+
+    <div id="actions-authed" class="actions hidden">
+      <button class="btn outline">Показать QR-карту</button>
+      <button class="btn outline subtle">Мои награды</button>
+      <button class="btn primary">Отметиться</button>
+    </div>
+
+    <footer class="ftr">© Salut & Co</footer>
+  </div>
+</body>
+</html>
